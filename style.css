@@ -1,0 +1,16 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+}
+
+input {
+    margin: 20px auto;
+    width: 15vw;
+    height: auto;
+    font: bold 1.5em sans-serif;
+}
